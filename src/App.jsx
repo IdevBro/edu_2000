@@ -1,6 +1,9 @@
 import React from "react";
+import Courses from "./pages/Courses";
 function App() {
-  return <div></div>;
+  return <div>
+    <Courses/>
+  </div>;
 }
 
 export default App;
