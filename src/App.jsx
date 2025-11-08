@@ -1,11 +1,6 @@
 import React from "react";
-
 function App() {
-  return (
-    <div>
-      <h1 className="bg-red-500">Appjs</h1>
-    </div>
-  );
+  return <div></div>;
 }
 
 export default App;
