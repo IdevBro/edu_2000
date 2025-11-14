@@ -8,7 +8,7 @@ import inn from "../assets//in.svg"
 export default function Footer() {
   return (
  <div>
-     <footer className="bg-white border-t border-gray-200 py-12">
+     <footer className="bg-white border-t border-gray-200 py-12 my-[100px]">
       <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-4 gap-10">
         
         <div>
